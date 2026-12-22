@@ -1,0 +1,92 @@
+{
+  "primary": {
+    "rank": [
+      "ranking_score",
+      "sample"
+    ],
+    "confidence": [
+      "prot_lig_chain_iptm_average_lddt_pli",
+      "prot_lig_chain_iptm_min_lddt_pli",
+      "prot_lig_chain_iptm_max_lddt_pli",
+      "lig_prot_chain_iptm_average_lddt_pli",
+      "lig_prot_chain_iptm_min_lddt_pli",
+      "lig_prot_chain_iptm_max_lddt_pli",
+      "lddt_pli"
+    ],
+    "structure": [
+      "pred_protein_receptor_heavy_atoms",
+      "pred_protein_ligand_heavy_atoms",
+      "pred_protein_min_dist",
+      "pred_protein_contact_pairs_4a",
+      "pred_protein_contact_pairs_6a",
+      "pred_protein_ligand_atoms_contacting_4a",
+      "pred_protein_receptor_atoms_contacting_4a",
+      "pred_protein_clash_pairs_2a",
+      "pred_protein_contact_density_4a",
+      "pred_protein_clash_density_2a",
+      "pred_all_other_min_dist",
+      "pred_all_other_contact_pairs_4a",
+      "pred_all_other_contact_pairs_6a",
+      "pred_all_other_clash_pairs_2a",
+      "pred_all_other_contact_density_4a",
+      "pred_all_other_clash_density_2a"
+    ],
+    "ligand": [
+      "ligand_num_heavy_atoms",
+      "ligand_num_rot_bonds"
+    ],
+    "physics": [
+      "pb_valid_all",
+      "tetrahedral_chirality",
+      "bond_lengths",
+      "bond_angles",
+      "internal_steric_clash",
+      "volume_overlap_with_protein"
+    ]
+  },
+  "external": [
+    "attempted",
+    "status_ok",
+    "confidence_primary",
+    "confidence_secondary",
+    "protein_drift_a",
+    "pocket_drift_a",
+    "heavy_atom_count_match",
+    "ligand_heavy_atoms",
+    "ligand_chiral_centers",
+    "pb_tetrahedral_chirality",
+    "pb_bond_lengths",
+    "pb_bond_angles",
+    "pb_internal_steric_clash",
+    "pb_volume_overlap_with_protein",
+    "pb_valid_all"
+  ],
+  "checks": [
+    "pb_mol_pred_loaded",
+    "pb_mol_true_loaded",
+    "pb_mol_cond_loaded",
+    "pb_sanitization",
+    "pb_inchi_convertible",
+    "pb_all_atoms_connected",
+    "pb_molecular_formula",
+    "pb_molecular_bonds",
+    "pb_double_bond_stereochemistry",
+    "pb_tetrahedral_chirality",
+    "pb_bond_lengths",
+    "pb_bond_angles",
+    "pb_internal_steric_clash",
+    "pb_aromatic_ring_flatness",
+    "pb_non-aromatic_ring_non-flatness",
+    "pb_double_bond_flatness",
+    "pb_internal_energy",
+    "pb_protein-ligand_maximum_distance",
+    "pb_minimum_distance_to_protein",
+    "pb_minimum_distance_to_organic_cofactors",
+    "pb_minimum_distance_to_inorganic_cofactors",
+    "pb_minimum_distance_to_waters",
+    "pb_volume_overlap_with_protein",
+    "pb_volume_overlap_with_organic_cofactors",
+    "pb_volume_overlap_with_inorganic_cofactors",
+    "pb_volume_overlap_with_waters"
+  ]
+}

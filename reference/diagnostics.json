@@ -1,0 +1,32 @@
+{
+  "overlap": {
+    "cases": 702,
+    "parsed": 701,
+    "pdb": 29,
+    "complex": 22,
+    "ligand_08": 100,
+    "chain_08": 178
+  },
+  "chain_matching": {
+    "poses": 931,
+    "queries": 201,
+    "different_iptm_values": [
+      815,
+      734,
+      749,
+      816,
+      737,
+      747
+    ]
+  },
+  "oracle": {
+    "previous": 820,
+    "independent": 845,
+    "gained": 31,
+    "lost": 6
+  },
+  "examples": {
+    "rescued": 255,
+    "low_absent": 75
+  }
+}
